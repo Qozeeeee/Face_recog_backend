@@ -1,0 +1,33 @@
+# Virtual env
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.log
+*.tmp
+*.temp
+
+# VS Code
+.vscode/
+.history/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Data & embeddings (jangan commit, ini bisa berisi data wajah user)
+data/
+*.pkl
+
+# Model files (biasanya besar & lisensi khusus)
+models/
+*.onnx
+
+# Uvicorn / FastAPI logs
+*.log
