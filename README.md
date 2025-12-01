@@ -12,8 +12,6 @@ Tugas utamanya:
 
 ## 📁 Struktur Project
 
-Kurang lebih seperti ini:
-
 ```text
 Face_recog_backend/
 ├── app.py              # FastAPI app (endpoint /enroll dan /verify)
@@ -22,3 +20,6 @@ Face_recog_backend/
 ├── requirements.txt    # Dependency Python
 ├── models/             # (dibuat manual) tempat menyimpan model ONNX
 └── data/               # (dibuat otomatis / manual) tempat menyimpan embeddings.pkl
+
+
+Model unduh di sini : https://huggingface.co/doguscank/facenet-onnx/tree/main
