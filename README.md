@@ -23,3 +23,20 @@ Face_recog_backend/
 
 
 Model unduh di sini : https://huggingface.co/doguscank/facenet-onnx/tree/main
+
+
+
+
+tambahan di file app.py :
+from fastapi.middleware.cors import CORSMiddleware
+
+
+app = FastAPI(title="Face Recognition API")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],          # untuk dev, bebas. Nanti bisa dipersempit.
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
